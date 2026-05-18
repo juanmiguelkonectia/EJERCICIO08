@@ -35,10 +35,13 @@ nav {
 .azul {
   background-color: blue;
   height: 400px;
+  position: relative;
 }
 
 .blancos {
   background-color: azure;
   width: 70px;
   height: 70px;
-}
+  position: absolute;
+}º
+/* .blancos:nth-child */
