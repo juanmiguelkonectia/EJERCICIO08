@@ -1,0 +1,44 @@
+body{
+  background-color: bisque;
+}
+
+header {
+  height: 50px;
+  background-color: aquamarine;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+nav {
+  background-color: #000000;
+  position: fixed;
+  z-index: 1;
+}
+
+.padre {
+  background-color: blueviolet;
+  min-width: 200px;
+  min-height: 1000px;
+  position: relative;
+}
+.hijo {
+  background-color: beige;
+  min-width: 50px;
+  min-height: 50px;
+  position: absolute;
+  right: 50%;
+  top: 50%;
+}
+
+/*colocar objetos con posicion*/
+.azul {
+  background-color: blue;
+  height: 400px;
+}
+
+.blancos {
+  background-color: azure;
+  width: 70px;
+  height: 70px;
+}
